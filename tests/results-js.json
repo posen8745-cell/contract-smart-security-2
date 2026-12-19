@@ -1,0 +1,136 @@
+{
+  "maskCases": 17,
+  "maskPositive": 16,
+  "knownLimitationCases": 1,
+  "riskRuleCase": "通過：5類提示",
+  "cryptoChecks": [
+    "密文不含原文字串",
+    "同內容重複加密產生不同 salt、IV 與密文",
+    "正確密碼還原",
+    "錯誤密碼拒絕",
+    "竄改密文拒絕",
+    "短密碼拒絕",
+    "不支援參數拒絕"
+  ],
+  "results": [
+    {
+      "case": "1 手機連字號",
+      "passed": true,
+      "limitation": false,
+      "total": 1,
+      "output": "手機:【手機號碼已遮蔽】"
+    },
+    {
+      "case": "2 手機不分隔",
+      "passed": true,
+      "limitation": false,
+      "total": 1,
+      "output": "【手機號碼已遮蔽】"
+    },
+    {
+      "case": "3 國際碼",
+      "passed": true,
+      "limitation": false,
+      "total": 1,
+      "output": "【手機號碼已遮蔽】"
+    },
+    {
+      "case": "4 全形數字",
+      "passed": true,
+      "limitation": false,
+      "total": 1,
+      "output": "【手機號碼已遮蔽】"
+    },
+    {
+      "case": "5 身分證格式",
+      "passed": true,
+      "limitation": false,
+      "total": 1,
+      "output": "身分證字號:【身分證字號已遮蔽】"
+    },
+    {
+      "case": "6 電子郵件",
+      "passed": true,
+      "limitation": false,
+      "total": 1,
+      "output": "測試 【電子郵件已遮蔽】"
+    },
+    {
+      "case": "7 含姓名標籤",
+      "passed": true,
+      "limitation": false,
+      "total": 1,
+      "output": "姓名:【當事人姓名已遮蔽】\n條款:請留意"
+    },
+    {
+      "case": "8 含地址標籤",
+      "passed": true,
+      "limitation": false,
+      "total": 1,
+      "output": "地址:【地址已遮蔽】\n合約內容"
+    },
+    {
+      "case": "9 生日西元",
+      "passed": true,
+      "limitation": false,
+      "total": 2,
+      "output": "生日:【出生日期已遮蔽】\n甲方:【當事人姓名已遮蔽】"
+    },
+    {
+      "case": "10 民國出生日期",
+      "passed": true,
+      "limitation": false,
+      "total": 1,
+      "output": "出生日期:【出生日期已遮蔽】\n條款"
+    },
+    {
+      "case": "11 金融帳號",
+      "passed": true,
+      "limitation": false,
+      "total": 1,
+      "output": "銀行帳號:【金融帳號已遮蔽】"
+    },
+    {
+      "case": "12 市話",
+      "passed": true,
+      "limitation": false,
+      "total": 1,
+      "output": "聯絡電話:【聯絡電話已遮蔽】"
+    },
+    {
+      "case": "13 重複個資",
+      "passed": true,
+      "limitation": false,
+      "total": 2,
+      "output": "【手機號碼已遮蔽】 / 【手機號碼已遮蔽】"
+    },
+    {
+      "case": "14 一般金額",
+      "passed": true,
+      "limitation": false,
+      "total": 0,
+      "output": "每月500元"
+    },
+    {
+      "case": "15 無標籤姓名（已知限制）",
+      "passed": true,
+      "limitation": true,
+      "total": 0,
+      "output": "陳測試來訪"
+    },
+    {
+      "case": "16 長數字非手機（邊界）",
+      "passed": true,
+      "limitation": false,
+      "total": 0,
+      "output": "單號109120000000"
+    },
+    {
+      "case": "17 多種個資",
+      "passed": true,
+      "limitation": false,
+      "total": 3,
+      "output": "姓名:【當事人姓名已遮蔽】\n手機:【手機號碼已遮蔽】\nE-mail:【電子郵件已遮蔽】\n自動續約"
+    }
+  ]
+}
