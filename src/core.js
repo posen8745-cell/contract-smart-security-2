@@ -25,8 +25,11 @@
     const counts=Object.fromEntries(rules.map(r=>[r.id,0]));
     for(const r of rules){
       text=text.replace(r.pattern,(...args)=>{
+        const marker=(r.keep?args[r.keep]:'')+'【'+r.label+'已遮蔽】';
+        // 已完全遮蔽的欄位不是新的個資命中；其他內容仍依原規則處理。
+        if(r.keep&&args[0]===marker)return marker;
         counts[r.id]++;
-        return (r.keep?args[r.keep]:'')+'【'+r.label+'已遮蔽】';
+        return marker;
       });
     }
     return {text,counts,total:Object.values(counts).reduce((a,b)=>a+b,0)};

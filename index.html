@@ -7,19 +7,89 @@
 <title>契約智多星 2.0｜合約與個資防護</title>
 <style>
 :root{--ink:#20302c;--muted:#667872;--green:#176349;--dark:#103d35;--light:#eaf4ef;--bg:#f3f5f2;--line:#d6e0da;--warn:#9b6017;--radius:13px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Noto Sans TC","Microsoft JhengHei",sans-serif;color:var(--ink);font-size:16px;line-height:1.55}button,input,textarea{font:inherit}button,.file-btn{cursor:pointer;min-height:40px;border:1px solid var(--line);border-radius:8px;background:white;color:var(--ink);font-weight:650;padding:9px 14px;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:background .16s,border-color .16s}button:hover,.file-btn:hover{background:#eff5f0;border-color:#9ab8a9}button:focus-visible,.file-btn:focus-within,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #65a78d;outline-offset:3px}button:disabled{opacity:.43;cursor:not-allowed}button.primary{background:var(--green);color:white;border-color:var(--green)}button.primary:not(:disabled):hover{background:#0f4e37}button.danger{color:#9f3a38;border-color:#e9c9c6}input[type=file]{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}a{color:var(--green)}header{background:var(--dark);color:white}nav{max-width:1240px;margin:auto;padding:19px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:19px;font-weight:800;letter-spacing:.02em;display:flex;align-items:center;gap:10px}.mark{width:33px;height:33px;display:grid;place-items:center;border-radius:9px;background:#2d735f;color:white;font-size:18px}.navlinks{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.navlinks a{font-weight:600;color:#e2f0e9;text-decoration:none;font-size:13px}.navlinks a:hover{text-decoration:underline}.local{font-size:12px;display:flex;align-items:center;gap:7px;color:#cee8da}.local:before{content:"";width:8px;height:8px;background:#77d5a1;border-radius:50%}main{max-width:1240px;margin:auto;padding:32px 28px 45px}.hero{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:25px}.hero h1{font-size:38px;line-height:1.2;letter-spacing:-1.1px;margin:0 0 8px}.hero p{margin:0;color:var(--muted);font-size:15px}.summary{display:flex;gap:10px}.stat{min-width:115px;padding:12px 15px;background:#fff;border:1px solid var(--line);border-radius:11px}.stat strong{display:block;font-size:28px;color:var(--green);font-variant-numeric:tabular-nums;line-height:1.2}.stat span{font-size:12px;color:var(--muted)}.notice{background:#fff9eb;border:1px solid #ead9b4;color:#805822;border-radius:9px;padding:12px 15px;margin:0 0 20px;font-size:13px}.panel{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 3px 15px #102d2208}.work{display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:16px}.panel{min-width:0}.section-title{display:flex;justify-content:space-between;align-items:center;gap:10px}.section-title h2{font-size:19px;margin:0}.desc{color:var(--muted);font-size:13px;margin:5px 0 15px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.editor{width:100%;height:300px;resize:vertical;display:block;border:1px solid #c7d7cf;border-radius:9px;padding:14px;line-height:1.75;font-size:15px;background:#fbfdfb;color:var(--ink);min-height:180px}.result{background:#f2f8f4;border-color:#bdd5c9}.toolbar.bottom{margin:13px 0 0}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px}.actions .primary{flex:1}.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0;min-height:28px}.chip{padding:3px 8px;background:#f1f3f1;border-radius:5px;color:#697b72;font-size:11px}.chip.hit{background:#e2f1e8;color:#176349;font-weight:700}.check{display:flex;gap:9px;align-items:flex-start;margin-top:10px;padding:10px;background:#f5f7f4;border-radius:7px;font-size:13px}.check input{accent-color:var(--green);margin-top:4px}.status{margin-top:10px;padding:9px 11px;border-radius:7px;font-size:12.5px}.status.ok{color:#1b654b;background:#e7f4eb}.status.warn{color:#8a5520;background:#fff3db}.photo{margin:12px 0;background:#f5f7f4;padding:12px;border-radius:7px}.photo img{display:block;max-width:100%;max-height:180px;margin:auto}.lower{display:grid;grid-template-columns:1.1fr .9fr;gap:16px;margin-top:16px;align-items:start}.risk-item{border-top:1px solid #e7ece8;padding:12px 0}.risk-item:first-child{border-top:0;padding-top:0}.risk-top{display:flex;align-items:center;gap:9px}.tag{font-size:11px;font-weight:700;padding:4px 8px;border-radius:5px;white-space:nowrap}.red{background:#f8e7e5;color:#a74b41}.amber{background:#fff1d5;color:#926321}.green{background:#e5f3e9;color:var(--green)}.neutral{background:#f0f3f0;color:var(--muted)}.risk-item p{margin:5px 0 0;color:#596b62;font-size:13px}.vault-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.field label{display:block;font-size:12px;font-weight:700;margin-bottom:5px}.field input{display:block;width:100%;min-width:0;padding:11px;border:1px solid #c7d7cf;border-radius:8px;background:#fafcfb}.subline{margin:17px 0;border:0;border-top:1px solid #e4eae4}.tiny{color:var(--muted);font-size:12px;margin:8px 0}.vaultbuttons{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.footerPanel{margin-top:16px;display:flex;justify-content:space-between;gap:15px;align-items:center}.footerPanel h3{margin:0;font-size:15px}.footerPanel p{margin:3px 0 0;color:var(--muted);font-size:13px}.tests{margin-top:12px}.tests ul{display:grid;grid-template-columns:1fr 1fr;gap:7px;list-style:none;padding:0;margin:10px 0}.tests li{padding:7px;border-radius:5px}.testpass{background:#e4f5eb;color:#165d42}.testfail{background:#fce9e7;color:#9f3b32}footer{max-width:1240px;margin:auto;padding:0 28px 28px;color:#6b7c73;font-size:12px}.footline{border-top:1px solid #cfdcd2;padding-top:18px;display:flex;justify-content:space-between;gap:15px}.file-btn{position:relative}[hidden]{display:none!important}@media(max-width:800px){.work,.lower{grid-template-columns:1fr}.hero{align-items:start;flex-direction:column}.hero h1{font-size:30px}.local{display:none}.summary{width:100%}.stat{flex:1}.editor{height:260px}.navlinks{gap:12px}nav{padding:16px}main{padding:24px 16px}footer{padding:0 16px 24px}.panel{padding:16px}.footerPanel{align-items:start;flex-direction:column}}@media(max-width:440px){.brand{font-size:16px}.navlinks{display:none}.vault-fields{grid-template-columns:1fr}.tests ul{grid-template-columns:1fr}.hero h1{font-size:27px}}
+
+/* Clear feedback for the locally executed operation. */
+.status.pending{background:#edf3f0;color:#315e4e;font-weight:650}
+#run.is-processing{opacity:.86;cursor:wait}
+#run.is-processing::before{content:"";width:15px;height:15px;border:2px solid rgba(255,255,255,.45);border-top-color:white;border-radius:50%;animation:work-spin .7s linear infinite}
+#resultPanel h2{scroll-margin-top:18px}
+@keyframes work-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#run.is-processing::before{animation:none}}
+
+.lab{margin:0 0 18px}
+.lab h2{margin:0;font-size:22px}
+.lab-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:5px}
+.lab-sub{color:var(--muted);font-size:14px;margin:4px 0 14px}
+.lab-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lab-card{min-width:0;border:1px solid var(--line);border-radius:10px;padding:16px;background:#fafcfb}
+.lab-card h3{margin:0 0 7px;font-size:17px}
+.lab-card p{margin:6px 0}
+.lab-metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 8px}
+.lab-metric{border:1px solid var(--line);border-radius:8px;padding:10px;background:white}
+.lab-metric strong{display:block;font-size:26px;line-height:1.3;font-variant-numeric:tabular-nums}
+.lab-metric span{font-size:12px;color:var(--muted)}
+.lab-metric.exposed strong{color:#a74b41}
+.lab-metric.protected strong{color:#176349}
+.lab-buttons{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.lab-code{max-width:100%;width:100%;height:124px;resize:vertical;border:1px solid #cad9d0;border-radius:7px;padding:10px;background:#fff;color:var(--ink);font:12px/1.5 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+.lab-label{display:block;font-size:12px;font-weight:700;margin:8px 0 5px}
+.lab-log{padding:0;list-style:none;margin:8px 0 0;max-height:220px;overflow:auto}
+.lab-log li{font-size:13px;border-top:1px solid var(--line);padding:8px 0}
+.lab-log li:first-child{border-top:0}
+.lab-log strong{display:inline-block;margin-right:6px;color:var(--green)}
+.lab-log strong.reject{color:#a74b41}
+.lab-note{margin:10px 0 0;font-size:12px;color:var(--muted)}
+.lab-pass{font-family:ui-monospace,monospace;font-weight:700;overflow-wrap:anywhere}
+.lab-output{white-space:pre-wrap;overflow-wrap:anywhere;max-height:160px;overflow:auto;background:white;border:1px solid var(--line);border-radius:7px;padding:10px;font-size:13px;margin:7px 0}
+.lab-details summary{cursor:pointer;color:var(--green);font-size:13px;font-weight:650;margin:8px 0}
+@media(max-width:800px){.lab-grid{grid-template-columns:1fr}.lab-card{padding:13px}}
 </style>
 </head>
 <body>
-<header><nav><div class="brand"><span class="mark" aria-hidden="true">✓</span>契約智多星 2.0</div><div class="navlinks"><a href="#workspace">合約工作區</a><a href="#risk">風險初篩</a><a href="#vault">加密保存</a><a href="#testing">測試</a></div><div class="local">本機模式・無外部 API</div></nav></header>
+<header><nav><div class="brand"><span class="mark" aria-hidden="true">✓</span>契約智多星 2.0</div><div class="navlinks"><a href="#securityLab">資安實驗</a><a href="#workspace">合約工作區</a><a href="#risk">風險初篩</a><a href="#vault">加密保存</a><a href="#testing">測試</a></div><div class="local">本機模式・無外部 API</div></nav></header>
 <main>
 <section class="hero"><div><h1>先保護資料，再讀懂合約</h1><p>個資遮蔽、合約風險初篩與本機加密｜高中自主學習原型</p></div><div class="summary"><div class="stat"><strong id="count">—</strong><span>個資命中筆數</span></div><div class="stat"><strong id="riskCount">—</strong><span>條款提示類別</span></div></div></section>
 <div class="notice"><strong>僅供虛構合約測試。</strong> 規則可能漏判或誤判，遮蔽結果必須人工核對；條款提示不是法律意見或安全保證。</div>
+<section class="panel lab" id="securityLab">
+<div class="lab-heading"><h2>資安實作實驗室</h2><span class="tag green">本機實驗・虛構資料</span></div>
+<p class="lab-sub">親手比較個資暴露、加密解鎖與密文竄改的實際結果。所有操作均在瀏覽器內完成。</p>
+<div class="lab-grid">
+  <article class="lab-card">
+    <h3>實驗一｜傳送前的個資洩漏檢查</h3>
+    <p class="desc">模擬外部分享前，使用相同個資規則檢查原始合約及遮蔽後合約；不會真正送出資料。</p>
+    <div class="lab-buttons"><button id="scanRaw">掃描原始合約</button><button id="scanMasked" class="primary">掃描遮蔽版本</button></div>
+    <div class="lab-metrics"><div class="lab-metric exposed"><span>原始版本：命中筆數</span><strong id="labRawCount">—</strong></div><div class="lab-metric protected"><span>遮蔽版本：命中筆數</span><strong id="labMaskedCount">—</strong></div></div>
+    <div id="labScanStatus" class="status" aria-live="polite">請選擇要檢查的版本。</div>
+    <details class="lab-details" id="labPayloadDetails"><summary>查看本次檢查的虛構資料</summary><pre class="lab-output" id="labPayload">尚未掃描</pre></details>
+    <hr class="subline">
+    <h3>挑戰｜找出規則漏判</h3>
+    <p class="desc">測試資料：「王小明昨天簽了合約。」（虛構姓名，無姓名標籤）</p>
+    <button id="scanMiss">檢查漏判案例</button><div id="labMissStatus" class="status" aria-live="polite" hidden></div>
+    <p class="lab-note">命中 0 筆只代表目前規則未偵測出個資，不能證明沒有外洩風險。</p>
+  </article>
+  <article class="lab-card">
+    <h3>實驗二｜AES-GCM 加密與完整性驗證</h3>
+    <p class="desc">加密的內容為固定的遮蔽後虛構合約；使用公開測試密碼 <span class="lab-pass">demo-contract-2026</span>，請勿輸入真實密碼。</p>
+    <div class="lab-buttons"><button class="primary" id="labEncrypt">產生加密封包</button><span class="tag neutral" id="labCipherState">尚未加密</span></div>
+    <label class="lab-label" for="labCipher">實際加密封包（JSON：salt、IV、密文）</label>
+    <textarea readonly class="lab-code" id="labCipher" placeholder="按下產生加密封包後，顯示實際密文。"></textarea>
+    <div class="lab-buttons"><button id="labTamper" disabled>竄改密文 1 個字元</button><button id="labRestore" disabled>還原原始密文</button></div>
+    <label class="lab-label" for="labPassword">解鎖密碼（實驗用）</label>
+    <div class="field"><input id="labPassword" type="text" autocomplete="off" maxlength="256" placeholder="輸入或選擇測試密碼" value="demo-contract-2026"></div>
+    <div class="lab-buttons"><button id="labCorrect" disabled>填入正確密碼</button><button id="labWrong" disabled>填入錯誤密碼</button><button id="labDecrypt" class="primary" disabled>執行解密驗證</button></div>
+    <div id="labCryptoStatus" class="status" aria-live="polite">先產生加密封包，再測試密碼與竄改行為。</div>
+    <pre id="labPlain" class="lab-output" hidden></pre>
+    <p class="lab-note">實驗使用 Web Crypto 的 PBKDF2-SHA256 與 AES-256-GCM；封包只在本頁記憶體中保存，不更動下方加密保險箱。</p>
+  </article>
+</div>
+<div class="lab-card" style="margin-top:14px"><div class="lab-heading"><h3>實際操作紀錄</h3><button id="labReset">重設實驗紀錄</button></div><p class="desc" id="labEmpty">尚無紀錄。每次掃描、加密及解密會紀錄實際結果。</p><ol class="lab-log" id="labLog" aria-live="polite"></ol></div>
+</section>
 <section class="work" id="workspace">
 <article class="panel"><div class="section-title"><h2>原始合約</h2><button id="sample">載入虛構範例</button></div><p class="desc">貼上文字、匯入 UTF-8 文字檔，或預覽照片後手動轉錄。</p><div class="toolbar"><label class="file-btn">匯入 TXT<input id="txtInput" type="file" accept=".txt,text/plain"></label><label class="file-btn">預覽照片<input id="photoInput" type="file" accept="image/png,image/jpeg,image/webp"></label><button id="clearAll">清空工作區</button></div>
 <div class="photo" id="photo" hidden><img id="photoImage" alt="使用者選擇的合約照片"><p class="tiny">照片僅本機預覽，請手動把文字輸入下方；未整合自動 OCR。</p></div>
 <textarea id="source" class="editor" aria-label="原始合約文字" placeholder="在此貼上虛構合約文字…"></textarea><div class="actions"><button class="primary" id="run">執行個資遮蔽</button></div><div id="inputStatus" class="status" aria-live="polite" hidden></div>
 </article>
-<article class="panel"><div class="section-title"><h2>遮蔽後合約</h2><span class="tag green">本機處理</span></div><p id="resultHint" class="desc">請先執行遮蔽，再逐字檢查結果。</p><div class="chips" id="detected" aria-live="polite"></div><textarea id="result" class="editor result" aria-label="遮蔽結果，可手動修改" placeholder="遮蔽結果將顯示在此處，也可手動修改…"></textarea>
+<article class="panel" id="resultPanel" aria-busy="false"><div class="section-title"><h2>遮蔽後合約</h2><span class="tag green">本機處理</span></div><p id="resultHint" class="desc">請先執行遮蔽，再逐字檢查結果。</p><div class="chips" id="detected" aria-live="polite"></div><textarea id="result" class="editor result" aria-label="遮蔽結果，可手動修改" placeholder="遮蔽結果將顯示在此處，也可手動修改…"></textarea>
 <label class="check"><input id="confirmed" type="checkbox">我已人工檢查結果，確認沒有要保護的個資，了解仍可能有漏判。</label><div class="actions"><button id="copyText" disabled>複製遮蔽文字</button><button id="copyPrompt" disabled>複製 AI 分析提示</button><button id="downloadText" disabled>下載 TXT</button></div><p class="tiny">不會自動連線至 AI。複製提示是由使用者自行決定是否另行貼到外部服務。</p><div class="status" id="exportStatus" hidden aria-live="polite"></div>
 </article></section>
 <section class="lower"><article class="panel" id="risk"><div class="section-title"><h2>合約風險初篩</h2><span class="tag neutral">字詞規則</span></div><p class="desc">比對遮蔽後文字的關鍵字，列出可以進一步確認的問題，並非 AI 法律審查。</p><div id="riskResults"></div><p id="emptyRisk" class="tiny">尚未初篩。</p></article>
@@ -56,8 +126,11 @@
     const counts=Object.fromEntries(rules.map(r=>[r.id,0]));
     for(const r of rules){
       text=text.replace(r.pattern,(...args)=>{
+        const marker=(r.keep?args[r.keep]:'')+'【'+r.label+'已遮蔽】';
+        // 已完全遮蔽的欄位不是新的個資命中；其他內容仍依原規則處理。
+        if(r.keep&&args[0]===marker)return marker;
         counts[r.id]++;
-        return (r.keep?args[r.keep]:'')+'【'+r.label+'已遮蔽】';
+        return marker;
       });
     }
     return {text,counts,total:Object.values(counts).reduce((a,b)=>a+b,0)};
@@ -115,15 +188,18 @@
 <script>'use strict';
 const C=ContractCore,$=id=>document.getElementById(id);
 const vaultKey='contract-master-2-v1-vault';
-let fresh=false, loadedEnvelope=null, photoURL=null;
+let fresh=false, processing=false, revision=0, loadedEnvelope=null, photoURL=null;
 const banner=(target,msg,ok=false)=>{const el=$(target);el.textContent=msg;el.className='status '+(ok?'ok':'warn');el.hidden=false;};
 function resetReview(){ $('confirmed').checked=false;sync(); }
-function sync(){const ready=fresh&&$('result').value.trim()&&$('confirmed').checked;
+function sync(){const ready=!processing&&fresh&&$('result').value.trim()&&$('confirmed').checked;
   ['copyText','copyPrompt','downloadText','saveVault'].forEach(id=>$(id).disabled=!ready);
-  if(!$('source').value.trim())$('run').disabled=true; else $('run').disabled=false;
+  const button=$('run');button.disabled=processing||!$('source').value.trim();
+  button.textContent=processing?'正在遮蔽…':fresh?'重新執行個資遮蔽':'執行個資遮蔽';
+  button.classList.toggle('is-processing',processing);
+  $('resultPanel').setAttribute('aria-busy',String(processing));$('result').readOnly=processing;
 }
-function stale(){fresh=false;$('result').value='';$('count').textContent='—';$('riskCount').textContent='—';$('detected').replaceChildren();$('riskResults').replaceChildren();$('emptyRisk').hidden=false;$('resultHint').textContent='請重新執行遮蔽，避免使用舊結果。';resetReview();}
-$('source').addEventListener('input',stale);
+function stale(){revision++;fresh=false;$('result').value='';$('count').textContent='—';$('riskCount').textContent='—';$('detected').replaceChildren();$('riskResults').replaceChildren();$('emptyRisk').hidden=false;$('emptyRisk').textContent='尚未初篩。';$('resultHint').textContent='請重新執行遮蔽，避免使用舊結果。';resetReview();}
+$('source').addEventListener('input',()=>{stale();banner('inputStatus','原文已變更，請重新執行個資遮蔽。');});
 function renderRisks(text){
   const findings=C.analyze(text);$('riskCount').textContent=findings.length;$('riskResults').replaceChildren();$('emptyRisk').hidden=!!findings.length;
   $('emptyRisk').textContent='未命中這組規則；不表示合約沒有風險。';
@@ -136,16 +212,36 @@ function renderRisks(text){
     item.append(top,p);$('riskResults').append(item);
   }
 }
-function run(){
-  const source=$('source').value;if(!source.trim())return;
+async function run(){
+  const source=$('source').value;if(processing||!source.trim())return;
   if(new TextEncoder().encode(source).length>110000){banner('inputStatus','文字過長，請縮短至約 35,000 個中文字以下。');return;}
-  const r=C.redact(source);$('result').value=r.text;$('count').textContent=r.total;$('detected').replaceChildren();
-  for(const rule of C.rules){const el=document.createElement('span');el.className='chip '+(r.counts[rule.id]?'hit':'');el.textContent=rule.label+' '+r.counts[rule.id];$('detected').append(el);}
-  $('resultHint').textContent='自動遮蔽完成，可直接修改右側結果。請逐字核對。';
-  fresh=true;renderRisks(r.text);resetReview();banner('inputStatus','處理完成。未送出任何網路請求。',true);
+  processing=true;stale();const currentRevision=revision;
+  banner('inputStatus','正在本機比對個資規則…',true);
+  $('inputStatus').className='status pending';
+  $('resultHint').textContent='正在處理合約…';
+  try{
+    // 留出短暫的介面回饋時間，讓本機快速運算仍看得見處理狀態。
+    await new Promise(resolve=>setTimeout(resolve,320));
+    if(revision!==currentRevision||$('source').value!==source)return;
+    const r=C.redact(source);$('result').value=r.text;$('count').textContent=r.total;$('detected').replaceChildren();
+    for(const rule of C.rules){const el=document.createElement('span');el.className='chip '+(r.counts[rule.id]?'hit':'');el.textContent=rule.label+' '+r.counts[rule.id];$('detected').append(el);}
+    const summary=r.total?'遮蔽完成，共命中 '+r.total+' 筆個資。':'遮蔽完成，這組規則未命中個資。';
+    $('resultHint').textContent=summary+' 請逐字人工核對，仍可能有漏判。';
+    fresh=true;renderRisks(r.text);resetReview();banner('inputStatus','✓ '+summary+' 未送出任何網路請求。',true);
+    const panel=$('resultPanel'), reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    panel.querySelector('h2').scrollIntoView({behavior:reduced?'auto':'smooth',block:window.matchMedia('(max-width:800px)').matches?'start':'nearest',inline:'nearest'});
+    if(!reduced&&panel.animate)panel.animate([{boxShadow:'0 0 0 4px rgba(23,99,73,.30)'},{boxShadow:'0 0 0 0 rgba(23,99,73,0)'}],{duration:1200,easing:'ease-out'});
+  }catch(e){
+    stale();banner('inputStatus','處理失敗，請重新執行。');
+  }finally{
+    processing=false;sync();
+  }
+}
+function loadSample(){
+  $('source').value=C.sample;stale();banner('inputStatus','已載入虛構範例，請按下「執行個資遮蔽」。',true);
 }
 $('run').addEventListener('click',run);
-$('sample').addEventListener('click',()=>{$('source').value=C.sample;stale();run();});
+$('sample').addEventListener('click',loadSample);
 $('result').addEventListener('input',()=>{resetReview();renderRisks($('result').value);$('resultHint').textContent='遮蔽結果已手動修改，請重新核對。';});
 $('confirmed').addEventListener('change',sync);
 $('clearAll').addEventListener('click',()=>{if(!confirm('清空目前的原文及遮蔽結果？已保存的加密資料不會刪除。'))return;$('source').value='';$('photoInput').value='';$('txtInput').value='';if(photoURL)URL.revokeObjectURL(photoURL);$('photo').hidden=true;stale();$('inputStatus').hidden=true;});
@@ -190,6 +286,99 @@ $('importVault').onchange=async e=>{
  catch(err){banner('vaultStatus','無法匯入：'+err.message);}finally{e.target.value='';}
 };
 $('deleteVault').onclick=()=>{if(!confirm('刪除瀏覽器中的加密紀錄？若未下載備份，資料將無法復原。'))return;try{localStorage.removeItem(vaultKey);loadedEnvelope=null;vaultBadge();banner('vaultStatus','本機加密紀錄已刪除。',true);}catch{banner('vaultStatus','瀏覽器無法刪除本機紀錄。');}};
+// Interactive training uses only the built-in synthetic contract; all state is local.
+const LAB_PW='demo-contract-2026', LAB_WRONG='wrong-demo-2026';
+let labOriginal=null, labActive=null, labBusy=false, labSeq=0;
+function labLog(action,message,ok){
+  const li=document.createElement('li'),label=document.createElement('strong');
+  label.textContent=ok?'#'+(++labSeq)+'｜驗證結果':'#'+(++labSeq)+'｜拒絕／風險';
+  if(!ok)label.className='reject';
+  li.append(label,document.createTextNode(action+'：'+message));
+  $('labLog').prepend(li);while($('labLog').children.length>20)$('labLog').lastChild.remove();
+  $('labEmpty').hidden=true;
+}
+function labScan(masked){
+  const payload=masked?C.redact(C.sample).text:C.sample;
+  const count=C.redact(payload).total;
+  $(masked?'labMaskedCount':'labRawCount').textContent=count;
+  $('labPayload').textContent=payload;
+  const message=masked?'遮蔽版本：這組規則命中 '+count+' 筆。請注意仍可能漏判。':'原始版本：掃描命中 '+count+' 筆，直接分享可能暴露個資。';
+  banner('labScanStatus',message,masked&&count===0);
+  labLog(masked?'掃描遮蔽版本':'掃描原始合約','命中 '+count+' 筆個資規則',masked&&count===0);
+}
+$('scanRaw').onclick=()=>labScan(false);
+$('scanMasked').onclick=()=>labScan(true);
+$('scanMiss').onclick=()=>{
+  const r=C.redact('王小明昨天簽了合約。');
+  banner('labMissStatus','實際命中 '+r.total+' 筆；句中存在虛構姓名但未被這組規則標示。這就是漏判，仍需人工複核。');
+  labLog('漏判案例','實際命中 '+r.total+' 筆；無姓名標籤仍可能漏判',false);
+};
+function labSync(){
+  const ready=!!labActive&&!labBusy,changed=!!labOriginal&&!!labActive&&labActive.data!==labOriginal.data;
+  $('labEncrypt').disabled=labBusy;
+  ['labCorrect','labWrong','labDecrypt'].forEach(id=>$(id).disabled=!ready);
+  $('labTamper').disabled=!ready||changed;$('labRestore').disabled=!ready||!changed;
+  $('labReset').disabled=labBusy;
+  $('labCipher').value=labActive?JSON.stringify(labActive,null,2):'';
+  $('labCipherState').textContent=labBusy?'正在運算…':!labActive?'尚未加密':changed?'密文已竄改':'原始加密封包';
+  $('labCipherState').className='tag '+(labBusy||!labActive?'neutral':changed?'red':'green');
+}
+function labClearPlain(){$('labPlain').hidden=true;$('labPlain').textContent='';}
+$('labEncrypt').onclick=async()=>{
+ if(labBusy)return;labBusy=true;labClearPlain();labSync();
+ banner('labCryptoStatus','正在使用 Web Crypto 建立加密封包…',true);
+ try{
+   const text=C.redact(C.sample).text;
+   const envelope=await C.encrypt(text,LAB_PW);
+   labOriginal={...envelope};labActive={...envelope};
+   const serialized=JSON.stringify(envelope);
+   const hasPlain=serialized.includes('自動續約')||serialized.includes('【虛構測試合約】');
+   banner('labCryptoStatus','加密成功。封包含隨機 salt、IV 及密文。'+(hasPlain?'偵測到明文，須進一步檢查。':'未找到指定的合約明文字詞。'),!hasPlain);
+   labLog('產生加密封包','AES-256-GCM 實際加密完成；新 salt 與 IV',!hasPlain);
+ }catch(e){banner('labCryptoStatus',e.message);labLog('建立封包',e.message,false);}
+ finally{labBusy=false;labSync();}
+};
+$('labTamper').onclick=()=>{
+ if(!labActive||labBusy||labActive.data!==labOriginal.data)return;
+ const before=labActive.data[0],after=before==='A'?'B':'A';
+ labActive={...labActive,data:after+labActive.data.slice(1)};
+ labClearPlain();labSync();banner('labCryptoStatus','已將密文 Base64 第一個字元由 '+before+' 改成 '+after+'。現在請以正確測試密碼解密。');
+ labLog('模擬竄改','已改動密文 1 個字元；尚待驗證',false);
+};
+$('labRestore').onclick=()=>{
+ if(!labOriginal||labBusy)return;labActive={...labOriginal};labClearPlain();labSync();
+ banner('labCryptoStatus','已還原原本的加密封包，可再次驗證。',true);labLog('還原密文','還原記憶體中的原始封包',true);
+};
+$('labCorrect').onclick=()=>{$('labPassword').value=LAB_PW;};
+$('labWrong').onclick=()=>{$('labPassword').value=LAB_WRONG;};
+$('labDecrypt').onclick=async()=>{
+ if(!labActive||labBusy)return;
+ const password=$('labPassword').value, changed=labActive.data!==labOriginal.data;
+ labBusy=true;labClearPlain();labSync();
+ banner('labCryptoStatus','正在驗證密文與密碼…',true);
+ const title='解密驗證（'+(changed?'竄改密文':'原始密文')+'）';
+ try{
+   const restored=await C.decrypt(labActive,password);
+   const matches=restored===C.redact(C.sample).text;
+   $('labPlain').textContent=restored;$('labPlain').hidden=false;
+   banner('labCryptoStatus',matches?'解密成功！還原內容與加密前一致。':'解密完成，但還原內容與預期不符。',matches);
+   labLog(title,matches?'解密成功，還原內容一致':'還原內容不一致',matches);
+ }catch(e){
+   banner('labCryptoStatus','解密拒絕：密碼不正確或密文完整性驗證失敗。未顯示明文。');
+   labLog(title,'Web Crypto 拒絕解密，未取得明文',false);
+ }finally{labBusy=false;labSync();}
+};
+$('labReset').onclick=()=>{
+ labOriginal=null;labActive=null;labSeq=0;labClearPlain();labSync();
+ $('labRawCount').textContent='—';$('labMaskedCount').textContent='—';
+ $('labPayload').textContent='尚未掃描';$('labPayloadDetails').open=false;
+ $('labMissStatus').hidden=true;$('labPassword').value=LAB_PW;
+ banner('labScanStatus','請選擇要檢查的版本。',true);
+ banner('labCryptoStatus','先產生加密封包，再測試密碼與竄改行為。',true);
+ $('labLog').replaceChildren();$('labEmpty').hidden=false;
+};
+labSync();
+
 $('showTests').onclick=()=>{$('testsPanel').hidden=!$('testsPanel').hidden;};
 $('runTests').onclick=async()=>{
  $('runTests').disabled=true;const out=$('testResults');out.replaceChildren();
@@ -209,6 +398,6 @@ $('runTests').onclick=async()=>{
  $('testSummary').textContent=pass+'/'+tests.length+' 項通過（僅限這些測試）';$('runTests').disabled=false;
 };
 if(!window.crypto?.subtle)banner('vaultStatus','此頁的環境未提供 Web Crypto；請用 HTTPS 或 localhost 開啟，其他本機功能仍可使用。');
-vaultBadge();sync();$('sample').click();
+vaultBadge();loadSample();
 </script>
 </body></html>

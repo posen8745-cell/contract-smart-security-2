@@ -17,11 +17,35 @@ with sync_playwright() as p:
  page.on('pageerror',lambda error:errors.append(str(error)))
  page.on('request',lambda request:requests.append(request.url))
  page.goto(url)
+ assert page.locator('#count').inner_text()=='—'
+ assert page.locator('#result').input_value()==''
+ assert '已載入虛構範例' in page.locator('#inputStatus').inner_text()
+ page.locator('#run').click()
+ page.wait_for_function("document.querySelector('#count').textContent==='7'")
+ assert '共命中 7 筆個資' in page.locator('#inputStatus').inner_text()
  assert page.locator('#count').inner_text()=='7'
  assert page.locator('#riskCount').inner_text()=='5'
  assert '0912-000-000' not in page.locator('#result').input_value()
  assert page.locator('#copyText').is_disabled()
- record('首頁虛構資料：7筆遮蔽、5類條款提示；未核對無法匯出')
+ record('首頁等待手動執行；7筆遮蔽、5類條款提示；未核對無法匯出')
+ page.locator('#scanRaw').click();assert page.locator('#labRawCount').inner_text()=='7'
+ page.locator('#scanMasked').click();assert page.locator('#labMaskedCount').inner_text()=='0'
+ page.locator('#scanMiss').click();assert '漏判' in page.locator('#labMissStatus').inner_text()
+ page.locator('#labEncrypt').click()
+ page.wait_for_function("document.querySelector('#labCipherState').textContent==='原始加密封包'")
+ original=json.loads(page.locator('#labCipher').input_value())
+ page.locator('#labCorrect').click();page.locator('#labDecrypt').click()
+ page.wait_for_function("document.querySelector('#labCryptoStatus').textContent.includes('解密成功')")
+ assert '自動續約' in page.locator('#labPlain').inner_text()
+ page.locator('#labWrong').click();page.locator('#labDecrypt').click()
+ page.wait_for_function("document.querySelector('#labCryptoStatus').textContent.includes('解密拒絕')")
+ assert not page.locator('#labPlain').is_visible()
+ page.locator('#labTamper').click();assert json.loads(page.locator('#labCipher').input_value())['data']!=original['data']
+ page.locator('#labCorrect').click();page.locator('#labDecrypt').click()
+ page.wait_for_function("document.querySelector('#labCryptoStatus').textContent.includes('解密拒絕')")
+ page.locator('#labRestore').click();assert json.loads(page.locator('#labCipher').input_value())==original
+ record('互動實驗：原始與遮蔽掃描、漏判、加密、正確／錯誤密碼及竄改拒絕')
+
  page.screenshot(path=str(ROOT/'tests/desktop.png'),full_page=True)
  page.locator('#confirmed').check()
  page.locator('#password').fill('test-passphrase-2026')
@@ -56,12 +80,14 @@ with sync_playwright() as p:
  page.locator('#source').fill('手機：0912-000-000')
  assert page.locator('#result').input_value()=='' and page.locator('#copyText').is_disabled()
  page.locator('#run').click()
+ page.wait_for_function("document.querySelector('#count').textContent==='1'")
  assert page.locator('#count').inner_text()=='1'
  page.locator('#confirmed').check();page.locator('#result').fill('修改結果')
  assert page.locator('#copyText').is_disabled()
  record('原文改動清除舊結果；手動修改必須重新核對')
  test_file=tmp/'sample.txt';test_file.write_text('電子郵件：student@example.invalid')
  page.locator('#txtInput').set_input_files(str(test_file));page.locator('#run').click()
+ page.wait_for_function("document.querySelector('#count').textContent==='1'")
  assert page.locator('#count').inner_text()=='1'
  record('TXT 本機匯入')
  page.locator('#showTests').click();page.locator('#runTests').click()
@@ -75,6 +101,8 @@ with sync_playwright() as p:
  assert phone.evaluate('document.documentElement.scrollWidth <= innerWidth')
  record('390px 手機介面無水平溢出')
  filepage=browser.new_page();filepage.goto((ROOT/'index.html').as_uri())
+ filepage.locator('#run').click()
+ filepage.wait_for_function("document.querySelector('#count').textContent==='7'")
  assert filepage.locator('#count').inner_text()=='7'
  record('離線 file:// 開啟與個資遮蔽功能')
  browser.close()

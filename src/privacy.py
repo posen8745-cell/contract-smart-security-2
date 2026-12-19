@@ -20,11 +20,16 @@ def redact(text):
     text = unicodedata.normalize('NFKC', text)
     counts = {}
     for key, label, pattern, keep, flags in RULES:
+        ignored = 0
         def replace(match):
+            nonlocal ignored
             prefix = match.group(keep) if keep else ''
-            return prefix + f'【{label}已遮蔽】'
+            marker = prefix + f'【{label}已遮蔽】'
+            if keep and match.group(0) == marker:
+                ignored += 1
+            return marker
         text, count = re.subn(pattern, replace, text, flags=flags)
-        counts[key] = count
+        counts[key] = count - ignored
     return {"text": text, "counts": counts, "total": sum(counts.values())}
 
 if __name__ == '__main__':

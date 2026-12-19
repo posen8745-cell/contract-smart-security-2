@@ -2,6 +2,7 @@
   "maskCases": 17,
   "maskPositive": 16,
   "knownLimitationCases": 1,
+  "rescanCase": "通過：虛構合約原始7筆，已遮蔽版本0筆；追加文字仍被遮蔽",
   "riskRuleCase": "通過：5類提示",
   "cryptoChecks": [
     "密文不含原文字串",
